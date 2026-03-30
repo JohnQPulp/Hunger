@@ -1,0 +1,17 @@
+{
+  "title": "Hunger",
+  "shortTitle": "Hunger",
+  "author": "Knut Hamsun",
+  "translator": "George Egerton",
+  "year": 1890,
+  "source": "https://standardebooks.org/ebooks/knut-hamsun/hunger/george-egerton",
+  "words": 66265,
+  "pulpDate": null,
+  "repo": "https://github.com/JohnQPulp/Hunger",
+  "links": {
+    "Goodreads": "https://www.goodreads.com/book/show/32585.Hunger",
+    "Wikipedia": "https://en.wikipedia.org/wiki/Hunger_(Hamsun_novel)"
+  },
+  "blurb": "foo",
+  "blurb2": "bar"
+}
