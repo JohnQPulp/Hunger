@@ -8,10 +8,9 @@
   "words": 66265,
   "pulpDate": null,
   "repo": "https://github.com/JohnQPulp/Hunger",
-  "links": {
-    "Goodreads": "https://www.goodreads.com/book/show/32585.Hunger",
-    "Wikipedia": "https://en.wikipedia.org/wiki/Hunger_(Hamsun_novel)"
-  },
+  "wikipedia": "https://en.wikipedia.org/wiki/Hunger_(Hamsun_novel)",
   "blurb": "foo",
-  "blurb2": "bar"
+  "blurb2": "bar",
+  "useAvif": true,
+  "authorWidth": null
 }
